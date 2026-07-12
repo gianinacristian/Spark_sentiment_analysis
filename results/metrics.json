@@ -1,0 +1,15 @@
+{
+  "rows_used": 4052,
+  "training_rows": 3039,
+  "test_rows": 1013,
+  "positive_share": 0.9461994076999013,
+  "majority_baseline_accuracy": 0.9461994076999013,
+  "accuracy": 0.947680157946693,
+  "balanced_accuracy": 0.758113494021636,
+  "roc_auc": 0.9420952742455874,
+  "macro_f1": 0.7516341381049088,
+  "negative_precision": 0.5172413793103449,
+  "negative_recall": 0.5454545454545454,
+  "positive_precision": 0.9738219895287958,
+  "positive_recall": 0.9707724425887265
+}

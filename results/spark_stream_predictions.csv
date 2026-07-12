@@ -1,0 +1,11 @@
+review_id,created_at,review_score,review_title,predicted_sentiment,positive_probability
+R25VHMDTB00B0F,2019-04-10T07:44:17Z,5,Just Get Through The First Half,positive,0.851
+R2647ASV1KNN78,2019-04-10T07:51:27Z,5,A Gentleman in Moscow,positive,0.884
+R2PWQ9YFBX79HF,2019-04-10T07:52:24Z,5,"A great read, or listen",positive,0.927
+R28UMZ0I9JR3SQ,2019-04-10T07:59:37Z,5,What a Page Turner!,positive,0.878
+R3VF8BTXDFAD56,2019-04-10T08:11:31Z,5,Amazing Book,positive,0.741
+R2ZFOCD2NFW959,2019-04-10T08:49:06Z,2,Skip this one,negative,0.065
+R3NT7O9WGUJX3W,2019-04-10T09:07:06Z,1,Iles phoned it in,negative,0.023
+R1BWKVZNFO766N,2019-04-10T09:19:16Z,1,contrived,negative,0.113
+RJN4U2B42DLC5,2019-04-10T09:54:06Z,2,Disappointed,positive,0.683
+RJH9N24Y8IHVN,2019-04-10T11:49:34Z,2,Cheesy thriller with a pathetic unlikable protagonist,negative,0.315

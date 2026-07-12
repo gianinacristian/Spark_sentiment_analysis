@@ -1,0 +1,41 @@
+term,coefficient,sentiment
+boring,-3.8895592575484272,negative
+reviews,-3.6067929275320423,negative
+money,-2.9795896333887253,negative
+waste,-2.937799776320023,negative
+pages,-2.712384887586384,negative
+finish,-2.423641122770021,negative
+politics,-2.3579906959373016,negative
+predictable,-2.22240635135822,negative
+did,-2.172120132686602,negative
+disappointment,-2.1608205594454035,negative
+disappointing,-2.0142652568340886,negative
+stopped,-1.9261774409739782,negative
+tedious,-1.9243152169811142,negative
+bored,-1.902318688079403,negative
+waste time,-1.8391934657493323,negative
+going,-1.8143854011633114,negative
+slow,-1.7925290254294057,negative
+trump,-1.7792897580574702,negative
+didn like,-1.7323807828452287,negative
+repetitive,-1.7234871621884,negative
+great,3.080129531554482,positive
+read,2.6435273043495666,positive
+love,2.151756128220722,positive
+life,2.116013084763964,positive
+enjoyed,1.6867736654184486,positive
+excellent,1.6658797590750876,positive
+loved,1.6645720784120122,positive
+wonderful,1.6132756024576462,positive
+amazing,1.5934275150601427,positive
+best,1.535465209269802,positive
+recommend,1.3652374061808965,positive
+hotel,1.322785103173194,positive
+history,1.2684154028869727,positive
+recipes,1.2259618202611844,positive
+story,1.2251151827222693,positive
+great book,1.2171880962676371,positive
+liked,1.1753931780764935,positive
+years,1.1579985352005142,positive
+wait,1.1154254628183962,positive
+characters,1.1063143943882323,positive
